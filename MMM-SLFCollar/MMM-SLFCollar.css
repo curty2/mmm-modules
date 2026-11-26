@@ -1,0 +1,8 @@
+.slfcollar table { border-spacing: 0 2px; }
+.slfcollar td { padding: 1px 8px 1px 0; }
+.slfcollar .pos { color: #7fd67f; }
+.slfcollar .neg { color: #e06c6c; }
+.slfcollar .tbar { height: 8px; background: #333; border-radius: 4px; margin: 4px 0; overflow: hidden; }
+.slfcollar .tfill { height: 100%; background: #7fd67f; border-radius: 4px; }
+.slfcollar .tfill.hit { background: #ffd75f; }
+.slfcollar .tfill.neg { background: #e06c6c; }

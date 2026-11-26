@@ -1,0 +1,9 @@
+/* MMM-CostcoGas — one line: now / 7d / 14d */
+.costcogas {
+  white-space: nowrap;
+}
+
+.costcogas .cg-sep {
+  display: inline-block;
+  width: 1.4em;
+}

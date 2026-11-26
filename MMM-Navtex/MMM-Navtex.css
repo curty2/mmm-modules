@@ -1,0 +1,13 @@
+.navtex {
+  text-align: left;
+}
+
+.navtex-text {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 15px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  margin: 0;
+  color: #fff;
+}

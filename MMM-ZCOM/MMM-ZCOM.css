@@ -1,0 +1,9 @@
+/* MMM-ZCOM — one line: price/%chg, day low/high, volume/avg volume */
+.zcom {
+  white-space: nowrap;
+}
+
+.zcom .z-sep {
+  display: inline-block;
+  width: 1.4em;
+}

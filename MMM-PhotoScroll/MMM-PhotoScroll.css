@@ -1,0 +1,21 @@
+/* MMM-PhotoScroll.css — drifting filmstrip; pictures grow leftwards.
+ * Positions are set from JS each frame (transform only, compositor-friendly);
+ * the container just clips, fades the edges and reserves vertical room. */
+.photoscroll {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%);
+}
+
+.photoscroll-img {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(0, -50%);
+  transform-origin: center center;
+  border-radius: 6px;
+  object-fit: cover;
+  will-change: transform;
+}

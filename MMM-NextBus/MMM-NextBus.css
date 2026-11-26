@@ -1,0 +1,67 @@
+.nextbus {
+  font-size: 0.9em;
+  line-height: 1.35;
+  text-align: left;
+}
+
+.nextbus .nb-stop {
+  font-size: 0.8em;
+  color: #999;
+  margin-bottom: 4px;
+}
+
+.nextbus .nb-table {
+  border-collapse: collapse;
+}
+
+.nextbus .nb-table td {
+  padding: 1px 8px 1px 0;
+  vertical-align: baseline;
+}
+
+.nextbus .nb-route {
+  font-weight: bold;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.nextbus .nb-dest {
+  color: #ccc;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nextbus .nb-mins {
+  color: #fff;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.nextbus .nb-sched {
+  font-size: 0.75em;
+  color: #888;
+}
+
+.nextbus .nb-bike {
+  color: #51b749;
+  margin-left: 6px;
+}
+
+.nextbus .nb-empty,
+.nextbus .nb-hint {
+  font-size: 0.8em;
+  color: #888;
+}
+
+.nextbus .nb-err {
+  color: #e67c73;
+}
+
+.nextbus .nb-arr {
+  color: #ccc;
+  font-size: 0.85em;
+  text-align: right;
+  white-space: nowrap;
+}

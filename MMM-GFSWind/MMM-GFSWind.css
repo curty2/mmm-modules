@@ -1,0 +1,12 @@
+/* MMM-GFSWind.css */
+.gfswind table {
+  border-spacing: 0;
+  margin-top: 4px;
+}
+.gfswind td {
+  padding: 1px 8px 1px 0;
+  white-space: nowrap;
+}
+.gfswind td:last-child {
+  padding-right: 0;
+}
