@@ -13,18 +13,6 @@ is not a live NAVTEX reception.
 
 https://www.weather.gc.ca/rss/marine/08600_e.xml
 
-## Install
-
-Delete the old module folder, remove old zips, unzip fresh, restart
-MagicMirror:
-
-```
-rm -rf ~/MagicMirror/modules/MMM-Navtex
-cd ~/MagicMirror/modules
-unzip MMM-Navtex.zip
-pm2 restart mm
-```
-
 ## Config
 
 ```js
