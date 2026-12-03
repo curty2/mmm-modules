@@ -8,8 +8,9 @@ Module.register("MMM-SLFCollar", {
     targetDate: "2026-12-31",
     dividendsBanked: 216,       // Sept $96 banked; add Q4 $120 when it lands (payable Dec 31)
     legs: [
-      { label: "Jan'27 $115 Call", kind: "call", K: 115, expiry: "2027-01-15", iv: 0.1790, qty: -1, fill: 2.95 },
-      { label: "Dec'26 $96 Put", kind: "put", K: 96, expiry: "2026-12-18", iv: 0.27, qty: 1, fill: 0.80 }
+      { label: "Jan'27 $115 Call", kind: "call", K: 115, expiry: "2027-01-15", iv: 0.1754, qty: -1, fill: 2.95 },
+      { label: "Dec'26 $96 Put", kind: "put", K: 96, expiry: "2026-12-18", iv: 0.2466, qty: 1, fill: 0.80 },
+      { label: "Jan'27 $90 Put", kind: "put", K: 90, expiry: "2027-01-15", iv: 0.2646, qty: 1, fill: 0.57 }
     ]
   },
 
